@@ -1,5 +1,5 @@
 # License
 
-Teaser ini gratis dibaca dan dicoba untuk belajar. Versi full AI Operating System UI/UX Logic Skill adalah produk berbayar hasil kerja keras RichKeyRick dan lisensinya ada di dalam paket pembeli.
+This teaser is free to read and try for learning. The full AI Operating System UI/UX Logic Skill is a paid product created by RichKeyRick, and its license is included in the buyer package.
 
-Atribusi sumber terbuka: gagasan mode permukaan Operate dan audit hasil render belajar dari impeccable berlisensi Apache-2.0. Gagasan pemeriksaan fokus, label, dan target sentuh belajar dari Web Interface Guidelines Vercel berlisensi MIT. Teks kedua sumber tidak disalin ke repo ini.
+Open-source attribution: the Operate surface mode idea and rendered-result audit approach were learned from impeccable, licensed under Apache-2.0. The focus, label, and touch-target checking ideas were learned from the Vercel Web Interface Guidelines, licensed under MIT. No text from either source is copied into this repository.
