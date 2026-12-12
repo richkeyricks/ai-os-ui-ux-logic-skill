@@ -1,0 +1,10 @@
+{
+  "activeBrandSpace": "richkeyrick",
+  "mode": "tidy",
+  "activeApp": "inbox",
+  "windows": [
+    { "app": "inbox", "state": "active", "draft": true },
+    { "app": "incoming-payments", "state": "minimized", "draft": false }
+  ],
+  "unreadNotifications": 3
+}
