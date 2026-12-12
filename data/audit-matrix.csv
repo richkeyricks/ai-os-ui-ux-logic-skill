@@ -1,0 +1,12 @@
+area,check,weight,pass_threshold
+window,focus correctness,3,100%
+dock,no duplicate windows,3,100%
+icons,legibility at small size,2,90%
+state,restore after reload,3,100%
+contrast,text contrast ratio,2,4.5
+
+
+
+
+
+
