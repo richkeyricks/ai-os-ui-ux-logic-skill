@@ -1,14 +1,14 @@
 # Teaser Window Logic
 
-Ringkasan prinsip dari versi full. Tabel transisi lengkap ada di paket berbayar.
+A summary of the principles from the full edition. The complete transition table is in the paid package.
 
-1. Satu aplikasi aktif memenuhi area kerja adalah bawaan rapi.
-2. Klik ikon aplikasi yang sudah berjalan memfokuskan jendelanya, bukan membuka salinan.
-3. Mode jendela bebas hanya pilihan pengguna, tombol Rapikan selalu tersedia.
-4. Jendela tidak keluar area kerja dan tidak menutup dock atau bilah atas.
-5. Menutup aplikasi berdraf bertanya dulu: simpan draf, buang, atau batal.
-6. Di ponsel satu aplikasi layar penuh dengan tab bar maksimal lima tujuan.
-7. Lencana notifikasi hanya dari peristiwa nyata, nol tidak ditampilkan.
-8. Ruang merek terpisah: data satu merek tidak tampil di merek lain.
-9. Ikon dewasa premium navy emas, dilarang kartun bayi dan emoji.
-10. Uji lebar 320, 375, 414, 768, 1024, dan 1440 sebelum menyatakan selesai.
+1. One active app filling the workspace is the tidy default.
+2. Clicking a running app icon focuses its window instead of opening a copy.
+3. Free-window mode is only a user choice, and a Tidy button is always available.
+4. Windows never leave the workspace and never cover the dock or the top bar.
+5. Closing an app with a draft asks first: save the draft, discard it, or cancel.
+6. On phones, one full-screen app at a time, with a tab bar of at most five destinations.
+7. Notification badges come only from real events; zero is never shown.
+8. Brand spaces are separate: one brand's data never appears in another brand.
+9. Premium adult icons in navy and gold; no baby cartoons and no emoji.
+10. Test widths of 320, 375, 414, 768, 1024, and 1440 before declaring the work done.
