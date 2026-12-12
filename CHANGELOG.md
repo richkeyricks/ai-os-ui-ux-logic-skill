@@ -2,4 +2,5 @@
 
 ## 1.0.0 Teaser
 
-Rilis teaser pertama: README 21 section, gambar navy emas, quick start, checklist teaser, contoh PRODUCT.md dan DESIGN.md, contoh state, dan skrip cek audit.
+First teaser release: a 21-section README, navy and gold artwork, quick start, teaser checklist, product and design document examples, a state example, and an audit checker script. All repository text is in English.
+
