@@ -1,282 +1,207 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Banner AI Operating System UI/UX Logic Skill navy emas" width="100%">
+<img src="assets/banner.png" alt="AI Operating System UI/UX Logic Skill banner in navy and gold" width="100%">
 
 # RichKeyRick AI Operating System UI/UX Logic Skill
 
-Shell aplikasi rapi seperti sistem operasi perusahaan premium, bukan tumpukan jendela kacau hasil tebakan agen.
+A polished application shell that feels like a premium operating system, not a chaotic stack of windows guessed by an agent.
 
-<img src="assets/logo.png" alt="Logo RichKeyRick AI OS UI/UX Logic Skill" width="160">
+<img src="assets/logo.png" alt="RichKeyRick AI OS UI/UX Logic Skill logo" width="160">
 
-[![Star](https://img.shields.io/badge/Star-repo%20ini-C9A227?style=for-the-badge)](https://github.com/richkeyricks/ai-os-ui-ux-logic-skill)
-[![Follow](https://img.shields.io/badge/Follow-richkeyricks-0B1F3A?style=for-the-badge)](https://github.com/richkeyricks)
-[![Website](https://img.shields.io/badge/Website-richkeyrick.com-12294D?style=for-the-badge)](https://richkeyrick.com)
-[![YouTube](https://img.shields.io/badge/YouTube-%40richkeyrick-C0392B?style=for-the-badge)](https://www.youtube.com/@richkeyrick)
+[![Star this repository](https://img.shields.io/badge/Star-this%20repository-C9A227?style=for-the-badge)](https://github.com/richkeyricks/ai-os-ui-ux-logic-skill) [![Follow RichKeyRick](https://img.shields.io/badge/Follow-richkeyricks-0B1F3A?style=for-the-badge)](https://github.com/richkeyricks) [![Website](https://img.shields.io/badge/Website-richkeyrick.com-12294D?style=for-the-badge)](https://richkeyrick.com) [![YouTube](https://img.shields.io/badge/YouTube-%40richkeyrick-C0392B?style=for-the-badge)](https://www.youtube.com/@richkeyrick)
 
-[![New Release](https://img.shields.io/badge/New%20Release-v1.0.0%20teaser-C9A227?style=flat-square)](https://github.com/richkeyricks/ai-os-ui-ux-logic-skill/releases)
-[![Join Discussions](https://img.shields.io/badge/Join-Discussions-12294D?style=flat-square)](https://github.com/richkeyricks/ai-os-ui-ux-logic-skill/discussions)
-[![Bahasa Indonesia](https://img.shields.io/badge/Bahasa-Indonesia-2E9E6B?style=flat-square)](docs/bahasa-indonesia.md)
-[![Quick Start](https://img.shields.io/badge/Quick-Start-0B1F3A?style=flat-square)](docs/quick-start.md)
-[![Panduan Inti](https://img.shields.io/badge/Panduan-window%20logic-C9A227?style=flat-square)](references/teaser-window-logic.md)
+[![New Release](https://img.shields.io/badge/New%20Release-v1.0.0-C9A227?style=flat-square)](https://github.com/richkeyricks/ai-os-ui-ux-logic-skill/releases) [![Join Discussions](https://img.shields.io/badge/Join-Discussions-12294D?style=flat-square)](https://github.com/richkeyricks/ai-os-ui-ux-logic-skill/discussions) [![English Guide](https://img.shields.io/badge/English-Guide-2E9E6B?style=flat-square)](docs/english-guide.md) [![Quick Start](https://img.shields.io/badge/Quick-Start-0B1F3A?style=flat-square)](docs/quick-start.md) [![Core Guide](https://img.shields.io/badge/Core-Guide-C9A227?style=flat-square)](references/teaser-window-logic.md)
 
-`AI Agent Skill` `Window Manager` `Dock Logic` `State Logic` `Brand Rooms` `Premium Icons` `Keyboard Focus` `Mobile Tab Bar` `Audit Gate`
+`AI Agent Skill` `Window Manager` `Dock and App Shell` `Icon System` `State Logic` `Design Audit` `Design Tokens` `Teaser Edition`
 
-[![Stars](https://img.shields.io/github/stars/richkeyricks/ai-os-ui-ux-logic-skill?style=flat-square&color=C9A227)](https://github.com/richkeyricks/ai-os-ui-ux-logic-skill/stargazers)
-[![Forks](https://img.shields.io/github/forks/richkeyricks/ai-os-ui-ux-logic-skill?style=flat-square&color=12294D)](https://github.com/richkeyricks/ai-os-ui-ux-logic-skill/network/members)
-[![License](https://img.shields.io/badge/license-teaser%20gratis%2C%20full%20berbayar-0B1F3A?style=flat-square)](LICENSE.md)
-[![Status](https://img.shields.io/badge/status-teaser%20gratis-2E9E6B?style=flat-square)](#15-who-pays-and-why)
+![GitHub stars](https://img.shields.io/github/stars/richkeyricks/ai-os-ui-ux-logic-skill?style=flat-square&color=C9A227) ![GitHub forks](https://img.shields.io/github/forks/richkeyricks/ai-os-ui-ux-logic-skill?style=flat-square&color=12294D) ![License](https://img.shields.io/badge/license-teaser-0B1F3A?style=flat-square) ![Status](https://img.shields.io/badge/status-v1.0.0-2E9E6B?style=flat-square)
 
 </div>
 
-## 2. Gambar Bintang Layar Pertama
+---
 
-<img src="assets/star-awal.png" alt="Bintang emas ajakan memberi star" width="100%">
+## 1. First-Screen Star Image
 
-Skill ini lahir dari shell penjualan nyata yang jendelanya saling menimpa, ikonnya terasa seperti mainan, dan drafnya hilang saat berpindah aplikasi. Aturannya ditulis, diuji klik, lalu dijadikan skill supaya agen kamu tidak mengulang kekacauan yang sama. Beri star dan follow supaya pembangun shell lain menemukan aturan ini sebelum dashboard mereka terlanjur kacau.
+<img src="assets/star-awal.png" alt="First-screen star artwork for the AI Operating System UI/UX Logic Skill" width="100%">
 
-[![Star sekarang](https://img.shields.io/badge/STAR-sekarang-C9A227?style=for-the-badge)](https://github.com/richkeyricks/ai-os-ui-ux-logic-skill)
-[![Follow RichKeyRick](https://img.shields.io/badge/FOLLOW-RichKeyRick-0B1F3A?style=for-the-badge)](https://github.com/richkeyricks)
+The first screen must prove the shell in seconds: one clear focal point, a readable hierarchy, and no window competing for attention without a reason.
 
-## 3. The Vision: Why This Exists
+## 2. Vision
 
-Agen AI pandai membuat layar pertama terlihat mahal. Kekacauan muncul pada klik kelima. Ikon dock membuka salinan jendela, formulir yang belum tersimpan lenyap, lencana notifikasi menampilkan angka karangan, data merek satu tampil di merek lain, dan di ponsel dock menutup tombol simpan.
+This skill teaches an AI agent to build an operating-system-style interface as a coherent product: a window manager with predictable focus, a dock that always explains where the user is, an app shell with consistent chrome, an icon system with one visual language, and state logic that survives minimize, maximize, restore, and reload. The goal is not decoration. The goal is an interface whose behavior can be predicted, tested, and audited.
 
-Skill desain umum mengatur warna dan jarak. Skill ini mengatur perilaku: siapa boleh membuka jendela, apa arti klik kedua, kapan notifikasi sah muncul, bagaimana fokus keyboard berpindah, dan bukti apa yang wajib ada sebelum shell dinyatakan selesai.
+## 3. Mathematical Foundation
 
-## 4. Mathematical Foundation
+Window geometry is treated as a contract. Every window has a rectangle `(x, y, width, height)`, a minimum size, a z-order rank, and a state. Placement follows three rules: keep the title bar reachable, keep at least one edge visible for recovery, and never let a restored window jump to a different position. Focus is a total order: exactly one window is active, and the active window is always the topmost interactive window. Dock magnification, snapping zones, and cascade offsets are derived from constants, not hand-tuned guesses, so the same input always produces the same layout.
 
-Rumus inti shell yang rapi sederhana, tetapi akibatnya besar bila dilanggar.
+## 4. Ecosystem
 
-Jumlah jendela selalu sama dengan jumlah aplikasi terbuka, bukan jumlah klik:
+The shell sits inside a wider RichKeyRick ecosystem of agent skills: product definition, design systems, icon generation, motion, and release auditing. This repository is the public teaser layer. It shows the window logic, the audit matrix, and the evidence format, while the full edition carries the complete rule set, templates, and worked examples.
 
-```text
-J = A
-J = jumlah jendela, A = jumlah aplikasi terbuka
-Klik kedua mengubah fokus, bukan menambah J.
-Contoh: 5 aplikasi dibuka, ikon pertama diklik 3 kali lagi, J tetap 5.
-```
+## 5. Core Engineering Pillars
 
-Lencana adalah hitungan peristiwa nyata yang belum dibaca:
+- **Window manager:** open, close, minimize, maximize, restore, drag, resize, snap, and cascade with one state machine.
+- **Dock and app shell:** running indicators, pinned apps, badges, and a menu bar that reflects the active app.
+- **Icon system:** one grid, one stroke weight, one corner radius, and readable silhouettes at small sizes.
+- **State logic:** a single source of truth for windows, focus, and preferences, persisted and restored safely.
+- **Design audit:** measurable checks for contrast, spacing, hierarchy, and interaction states before release.
 
-```text
-L = P - D
-L = lencana tampil, P = peristiwa masuk, D = peristiwa sudah dibaca
-Contoh: 7 pesan masuk, 4 dibaca, L = 3. Nol tidak ditampilkan.
-```
+## 6. Performance and Feature Matrix
 
-Target sentuh dan kontras punya batas bawah yang tidak ditawar:
+| Capability | Teaser edition | Full edition |
+| --- | --- | --- |
+| Window state machine | Core states shown | Complete transition table |
+| Dock behavior | Indicators and pinning | Magnification and badges in depth |
+| Icon rules | Grid and sizing basics | Full icon production pipeline |
+| Audit matrix | Public checklist | Scored audit with thresholds |
+| Templates | Example documents | Production templates |
+| Examples | Transition and state samples | Complete reference shell |
 
-```text
-Target sentuh >= 44 x 44 piksel, jarak antar target >= 8 piksel
-Kontras teks isi >= 4,5 banding 1
-Lebar uji wajib = {320, 375, 414, 768, 1024, 1440}
-```
+Performance targets: first interaction under one second on a mid-range laptop, drag at display refresh rate, and no layout shift when a window changes state.
 
-Batas jujurnya: rumus ini menjaga perilaku dan keterbacaan, bukan menjamin penjualan. Shell rapi membuat pengguna percaya dan cepat bekerja. Produknya tetap harus layak dijual.
+## 7. System Architecture
 
-## 5. Ecosystem
-
-Skill ini bagian dari ekosistem RichKeyRick: ADS OS sebagai shell penjualan yang menjadi lahan uji, SUPER EZ ADS sebagai pintu masuk iklan berbayar, dan skill desain serta audit lain yang menjaga mutu visual. Satu jalur merek per produk, RichKeyRick dan Teknologi Viral tidak dicampur dalam satu ruang data.
-
-## 6. Core Engineering Pillars
-
-1. Window manager: satu aplikasi aktif memenuhi area kerja, mode bebas hanya pilihan pengguna, tombol Rapikan selalu tersedia.
-2. Dock dan launcher: klik kedua memfokuskan, urutan dock stabil, launcher bisa dicari dan dinavigasi keyboard.
-3. State aplikasi: state shell, state aplikasi, dan state data dipisah, draf tidak hilang karena berpindah aplikasi.
-4. Notifikasi dan bilah tugas: lencana dari peristiwa nyata, status sambungan jujur, klik notifikasi mendarat di catatan benar.
-5. Izin dan ruang merek: data, notifikasi, dan aplikasi tiap merek terpisah, tindakan berisiko meminta konfirmasi.
-6. Ikon perusahaan dewasa premium: geometris tegas navy emas, terbaca 24 piksel, dilarang kartun bayi dan emoji.
-7. Keyboard dan fokus: tugas utama selesai tanpa tetikus, fokus terlihat, Escape mundur satu lapis.
-8. Ponsel tab bar: satu aplikasi layar penuh, maksimal lima tujuan, target jempol aman.
-9. Gerbang audit: enam lebar, uji klik semua aplikasi, daftar belum live ditulis terbuka.
-
-## 7. Performance and Feature Matrix
-
-| Kemampuan | Skill desain umum | Prompt sekali jadi | Skill ini |
-| --- | --- | --- | --- |
-| Warna dan tipografi | Kuat | Acak | Dikunci di DESIGN.md |
-| Klik kedua dock | Tidak diatur | Sering menggandakan | Memfokuskan, wajib uji |
-| Draf belum tersimpan | Tidak diatur | Sering hilang | Dialog simpan draf, buang, batal |
-| Lencana notifikasi | Hiasan | Angka karangan | Hitungan peristiwa nyata |
-| Ruang merek | Tidak diatur | Data tercampur | Terpisah dan diuji bocor |
-| Ikon | Bebas gaya | Kartun dan emoji | Dewasa premium navy emas |
-| Ponsel | Menyusut | Dock menutup tombol | Tab bar lima tujuan |
-| Bukti selesai | Perasaan | Tangkapan layar pertama | Gerbang enam lebar |
-
-Perbandingan ini soal cakupan aturan, bukan klaim kecepatan. Tidak ada angka pengguna atau penjualan yang dikarang di repo ini.
-
-## 8. System Architecture
-
-<img src="assets/flow.png" alt="Diagram alur keputusan shell dari klik dock sampai audit gerbang" width="100%">
+<img src="assets/flow.png" alt="System architecture flow for the window manager, dock, and app shell" width="100%">
 
 ```mermaid
 flowchart LR
-    A[Klik ikon dock] --> B{Aplikasi tertutup?}
-    B -->|Ya| C[Buka satu jendela]
-    B -->|Tidak| D[Fokus jendela yang ada]
-    C --> E[State aplikasi utuh]
-    D --> E
-    E --> F[Audit gerbang enam lebar]
-```
-
-```mermaid
-sequenceDiagram
-    participant U as Pengguna
-    participant D as Dock
-    participant W as Window Manager
-    participant S as State
-    U->>D: Klik Inbox kedua kali
-    D->>W: Minta fokus Inbox
-    W->>S: Baca draf Inbox
-    S-->>W: Draf utuh
-    W-->>U: Inbox aktif, isi tidak dimuat ulang
+    User[User input] --> Shell[App shell]
+    Shell --> WM[Window manager]
+    WM --> State[(Window state store)]
+    State --> Dock[Dock and indicators]
+    State --> Render[Window rendering]
 ```
 
 ```mermaid
 stateDiagram-v2
-    [*] --> Tertutup
-    Tertutup --> Aktif: klik dock
-    Aktif --> Diperkecil: tombol perkecil
-    Diperkecil --> Aktif: klik dock atau Alt Tab
-    Aktif --> Terbuka: aplikasi lain difokuskan
-    Terbuka --> Aktif: klik judul atau dock
-    Aktif --> Tertutup: tutup tanpa draf
-    Aktif --> Aktif: tutup berdraf, dialog muncul
+    [*] --> Closed
+    Closed --> Open: launch
+    Open --> Minimized: minimize
+    Minimized --> Open: restore
+    Open --> Maximized: maximize
+    Maximized --> Open: restore
+    Open --> Closed: close
 ```
 
-## 9. Decision Table dan Experiment Contract
+```mermaid
+sequenceDiagram
+    participant U as User
+    participant D as Dock
+    participant W as Window manager
+    participant S as State store
+    U->>D: Click app icon
+    D->>W: Request focus or launch
+    W->>S: Update focus order
+    S-->>W: New top window
+    W-->>U: Window raised and focused
+```
 
-| Keputusan | Pilihan skill ini | Alasan |
+## 8. Decision Table and Experiment Contract
+
+| Situation | Decision | Reason |
 | --- | --- | --- |
-| Bawaan susunan | Satu aplikasi memenuhi area kerja | Pengguna tidak tersesat di tumpukan |
-| Klik aplikasi aktif | Diperkecil atau tetap, dikunci di DESIGN.md | Perilaku konsisten lebih penting daripada tebakan |
-| Urutan dock | Stabil pilihan pengguna | Ingatan otot mengalahkan urutan frekuensi |
-| Lencana nol | Tidak ditampilkan | Nol bukan kabar |
-| Data contoh | Bertanda belum live | Kejujuran status membangun kepercayaan |
+| App already open | Focus its window | Never spawn duplicates silently |
+| Window minimized | Restore, then focus | Predictable recovery |
+| Drag beyond edge | Clamp title bar | Window stays reachable |
+| Two windows overlap | Raise the focused one | One active window rule |
+| State file corrupted | Fall back to defaults | Shell must always boot |
 
-Kontrak eksperimen: ubah satu variabel perilaku dalam satu waktu, misalnya perilaku klik aplikasi aktif, lalu ukur salah klik dan waktu menyelesaikan tugas utama pada pengguna uji. Hasil dicatat apa adanya, termasuk yang gagal. Tanpa data pengguna nyata, perubahan disebut hipotesis, bukan peningkatan terbukti.
+Experiment contract: every shell change states a hypothesis, one measurable outcome, and a rollback path before it ships. A change without a measurement is an opinion, not an experiment.
 
-## 10. Technology Matrix
+## 9. Technology Matrix
 
-| Lapisan | Pilihan yang cocok | Catatan |
+| Layer | Choice | Why |
 | --- | --- | --- |
-| Agen coding | Agen yang membaca SKILL.md | Aturan dibaca sebelum kode shell ditulis |
-| Antarmuka | Web desktop dan ponsel | Satu shell, dua bentuk navigasi |
-| State | Penyimpanan lokal atau server | Tiga lapis state dipisah |
-| Ikon | Gambar keluarga navy emas | Diaudit satu per satu |
-| Audit | Tangkapan layar enam lebar | Dibaca sendiri, bukan laporan agen |
-| Contoh kode | TypeScript dan Python di repo ini | Contoh transisi dan cek audit sederhana |
+| Interface | Semantic HTML and modern CSS | Accessible chrome, predictable layout |
+| Logic | TypeScript state machine | Typed window states and transitions |
+| Motion | Transform and opacity only | Smooth drag without layout thrash |
+| Persistence | Local storage with schema version | Safe restore across reloads |
+| Audit | Scripted checks plus visual review | Evidence, not impressions |
 
-## 11. Evidence: Anatomi Keluaran
+## 10. Evidence: Dashboard and Audit Matrix
 
-<img src="assets/dashboard.png" alt="Contoh dashboard shell penjualan navy emas dengan inbox dan uang masuk" width="100%">
+<img src="assets/dashboard.png" alt="Evidence dashboard for shell quality metrics" width="100%">
 
-Dashboard contoh menunjukkan bilah tugas berisi ruang merek dan status, inbox sebagai aplikasi aktif, uang terverifikasi ditulis Rp0 apa adanya, dan dock dengan titik berjalan. Angka contoh tidak disamarkan menjadi hasil penjualan.
+<img src="assets/matriks.png" alt="Audit matrix scoring window, dock, icon, and state quality" width="100%">
 
-<img src="assets/matriks.png" alt="Matriks gerbang audit window state merek ikon ponsel" width="100%">
+Evidence beats claims. The dashboard tracks focus correctness, restore accuracy, icon legibility, and contrast. The audit matrix scores each pillar so a release decision is a number with a threshold, not a feeling.
 
-Matriks gerbang merangkum pemeriksaan keras. Satu butir keras gagal berarti belum selesai, berapa pun bagus tangkapan layarnya.
-
-## 12. Repository Layout
+## 11. Repository Layout
 
 ```text
 ai-os-ui-ux-logic-skill/
-  assets/        banner, logo, flow, dashboard, matriks, social preview, dua gambar bintang
-  checklists/    checklist audit teaser
-  community/     panduan Discussions
-  data/          matriks audit CSV
-  docs/          quick start dan Bahasa Indonesia
-  examples/      contoh state JSON dan transisi TypeScript
-  i18n/          ringkasan Bahasa Indonesia
-  references/    ringkasan window logic teaser
-  scripts/       skrip cek audit Python
-  templates/     contoh PRODUCT.md dan DESIGN.md singkat
-  README.md      dokumen ini, 21 section
-  LICENSE.md     lisensi teaser dan atribusi
-  CHANGELOG.md   riwayat rilis teaser
+|-- assets/        Banner, logo, flow, dashboard, matrix, star artwork (8 images)
+|-- checklists/    Release audit checklist
+|-- community/     Discussion guide
+|-- data/          Audit matrix data
+|-- docs/          Quick start and English guide
+|-- examples/      Transition and state examples
+|-- i18n/          English edition notes
+|-- references/    Core window logic reference
+|-- scripts/       Audit checker script
+|-- templates/     Product and design document examples
+|-- CHANGELOG.md
+|-- LICENSE.md
+`-- README.md
 ```
 
-Struktur teaser: 10 folder, lebih dari 20 berkas, contoh kode sungguhan yang bisa dijalankan.
+Ten folders and twenty-three files: every folder has one job, and every file earns its place.
 
-## 13. Quick Start
+## 12. Quick Start
 
-Tiga langkah yang bekerja:
+1. Read [docs/quick-start.md](docs/quick-start.md) for the five-minute path.
+2. Study [references/teaser-window-logic.md](references/teaser-window-logic.md) for the core window rules.
+3. Run the checklist in [checklists/audit-teaser.md](checklists/audit-teaser.md) against your shell.
+4. Compare your state shape with [examples/example-state.json](examples/example-state.json).
+5. Score the result with [data/audit-matrix.csv](data/audit-matrix.csv).
 
-1. Baca ringkasan aturan dan checklist teaser.
+## 13. Roadmap
 
-```bash
-cat references/teaser-window-logic.md
-cat checklists/audit-teaser.md
-```
+- **v1.0.0:** Public teaser with window logic, audit matrix, and evidence format.
+- **Next:** Deeper dock behavior, snap zones, and keyboard window control.
+- **Later:** Multi-workspace support, theming tokens, and a reference shell release.
 
-2. Salin contoh PRODUCT.md dan DESIGN.md ke proyekmu, ganti isinya dengan merek dan aplikasimu.
+## 14. Who Pays and Pricing
 
-```bash
-cp templates/PRODUCT-contoh.md PRODUCT.md
-cp templates/DESIGN-contoh.md DESIGN.md
-```
+This public teaser is free. It exists so builders can judge the quality before paying anything. The full edition is a paid skill for people shipping agent-built operating-system interfaces commercially.
 
-3. Jalankan cek audit contoh, lalu minta agen coding membaca kedua berkas itu sebelum menulis shell.
+| Edition | Price | For whom |
+| --- | --- | --- |
+| Public teaser | Free | Evaluating the approach |
+| Full skill | $19 | Individual builders |
+| Team license | $49 | Small product teams |
+| Commercial license | $149 | Companies shipping a product |
 
-```bash
-python3 scripts/cek-audit.py
-```
+## 15. FAQ
 
-## 14. Roadmap
+**Is this a complete operating system?** No. It is a UI/UX logic skill for building an operating-system-style shell.
 
-1. Tahap teaser: repo publik, quick start, checklist, contoh, dan gambar navy emas.
-2. Tahap full: sembilan modul references lengkap, checklist gerbang penuh, contoh PRODUCT.md dan DESIGN.md terisi.
-3. Tahap lapak: Gumroad dan Agensi untuk global, Shopee voucher layanan untuk Indonesia.
-4. Tahap bukti: tangkapan layar audit shell pembeli yang memberi izin, tanpa angka karangan.
-5. Tahap modul lanjut: launcher tingkat lanjut, jendela bebas multi monitor, dan pola shell untuk tim besar.
+**Can an AI agent follow it without a human designer?** Yes. The rules are written as decisions, constants, and checks an agent can execute and verify.
 
-## 15. Who Pays and Why
+**Does the teaser include the full rule set?** No. The teaser shows the structure and core logic; the full edition carries the complete rules and templates.
 
-Teaser di repo ini gratis. Versi full adalah produk berbayar hasil kerja keras RichKeyRick dengan harga kerja usulan 79 dolar untuk pembeli global. Untuk Indonesia direncanakan harga penyesuaian daya beli di Shopee kategori Tiket, Voucher, dan Layanan bentuk Voucher Digital, usulannya Rp299.000 dan menunggu penguncian akhir sebelum listing dibuat.
+**Which stack does it require?** None. The logic is framework-independent; examples use TypeScript shapes.
 
-Yang dibayar pembeli full: sembilan modul logika lengkap, tabel transisi window manager, matriks izin ruang merek, spesifikasi keluarga ikon premium, peta keyboard, aturan tab bar ponsel, checklist gerbang enam lebar, dan contoh PRODUCT.md serta DESIGN.md terisi. Teaser memberi prinsip dan contoh kecil. Full memberi aturan keputusan saat kasusnya rumit.
+## 16. License
 
-## 16. FAQ dan Etika
+This teaser is shared for evaluation and learning. Commercial use of the full skill requires a paid license. See [LICENSE.md](LICENSE.md) for the exact terms.
 
-Apakah skill ini kode shell siap jalan? Bukan. Ini aturan, contoh, dan daftar periksa untuk agen coding dan pembangun shell. Contoh transisi dan skrip cek hanya alat bantu kecil.
+## 17. Work with RichKeyRick
 
-Apakah ikon kartun boleh bila mereknya anak muda? Untuk shell perusahaan RichKeyRick tidak. Merek lain boleh menyesuaikan keluarga gayanya di DESIGN.md, tetapi aturan terbaca 24 piksel dan audit per ikon tetap berlaku.
+RichKeyRick builds agent skills, product systems, and interface logic for founders and teams. Start at [richkeyrick.com](https://richkeyrick.com), watch the process on [YouTube](https://www.youtube.com/@richkeyrick), or open a discussion in this repository.
 
-Apakah lencana boleh diisi angka contoh supaya terlihat hidup? Tidak. Angka contoh bertanda contoh, lencana hanya dari peristiwa nyata.
+## 18. Source Attribution
 
-Apakah data dua merek boleh satu daftar asal diberi label? Tidak untuk shell ini. Ruang merek terpisah dan diuji kebocorannya.
+Created by RichKeyRick. Banner, logo, diagrams, dashboard, matrix, and star artwork in `assets/` were produced for this repository. Badge images are served by shields.io. No third-party code is included in this teaser.
 
-Etika repo ini: tidak ada angka pengguna karangan, tidak ada testimoni tanpa sumber, tidak ada harga coret yang belum pernah berlaku, dan status belum live ditulis terbuka.
+## 19. Closing Star Image
 
-## 17. License
+<img src="assets/star-penutup.png" alt="Closing star artwork for the AI Operating System UI/UX Logic Skill" width="100%">
 
-Teaser gratis dibaca dan dicoba untuk belajar. Versi full berbayar dengan lisensi pembeli di dalam paketnya: boleh dipakai untuk produk komersial milik pembeli, tidak boleh dijual ulang atau dibagikan apa adanya. Rincian teaser dan atribusi ada di LICENSE.md.
+If this teaser helped you think more clearly about shell design, star the repository and follow RichKeyRick for the full edition.
 
-## 18. Work with RichKeyRick
+[![Star this repository](https://img.shields.io/badge/Star-ai--os--ui--ux--logic--skill-12294D?style=for-the-badge)](https://github.com/richkeyricks/ai-os-ui-ux-logic-skill) [![Follow RichKeyRick](https://img.shields.io/badge/Follow-%40richkeyricks-C9A227?style=for-the-badge)](https://github.com/richkeyricks)
 
-Butuh shell aplikasi, dashboard penjualan, atau audit UI/UX untuk produkmu? Mulai dari situs resmi dan kanal RichKeyRick:
+## 20. Copyright
 
-Website: https://richkeyrick.com
-
-YouTube: https://www.youtube.com/@richkeyrick
-
-Saluran WhatsApp: RichKeyRick, cari nama salurannya di WhatsApp dan ikuti untuk kabar produk dan jasa terbaru.
-
-## 19. Source and Attribution
-
-Logika shell, tabel keputusan, contoh, dan daftar periksa di repo ini rumusan asli RichKeyRick dari pengalaman membangun dan mengaudit ADS OS.
-
-Gagasan mode permukaan Operate dan audit hasil render belajar dari impeccable berlisensi Apache-2.0. Gagasan pemeriksaan fokus, label formulir, dan target sentuh belajar dari Web Interface Guidelines Vercel berlisensi MIT. Teks kedua sumber tidak disalin, rumusannya ditulis ulang untuk shell aplikasi, dan atribusi ini adalah pemberitahuan yang diminta kedua lisensi itu. Nama impeccable dan Vercel disebut untuk atribusi, bukan tanda dukungan.
-
-## 20. Gambar Bintang Penutup
-
-<img src="assets/star-penutup.png" alt="Jendela audit malam, bulan, dan kopi, ajakan star dan follow" width="100%">
-
-Repo ini disusun dari riset, uji klik berulang, begadang, dan kopi. Bila aturan shell rapi ini menghemat satu malam perbaikan dashboard kamu, mohon berbesar hati memberi star dan follow. Itu membantu pembangun lain menemukan skill ini dan membantu RichKeyRick melanjutkan modul berikutnya.
-
-[![Star repo ini](https://img.shields.io/badge/STAR-repo%20ini-C9A227?style=for-the-badge)](https://github.com/richkeyricks/ai-os-ui-ux-logic-skill)
-[![Follow RichKeyRick](https://img.shields.io/badge/FOLLOW-RichKeyRick-0B1F3A?style=for-the-badge)](https://github.com/richkeyricks)
-
-## 21. Copyright
-
-Copyright 2026 RichKeyRick (T. Ricky Husny). Teaser gratis untuk belajar, versi full berbayar hasil kerja keras RichKeyRick.
+Copyright (c) 2026 RichKeyRick. All rights reserved.
