@@ -1,0 +1,10 @@
+{
+  "ruangMerekAktif": "richkeyrick",
+  "mode": "rapi",
+  "aplikasiAktif": "inbox",
+  "jendela": [
+    {"aplikasi": "inbox", "keadaan": "aktif", "draf": true},
+    {"aplikasi": "uang-masuk", "keadaan": "diperkecil", "draf": false}
+  ],
+  "notifikasiBelumDibaca": 3
+}
