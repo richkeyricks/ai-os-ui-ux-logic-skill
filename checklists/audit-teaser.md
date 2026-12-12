@@ -1,10 +1,8 @@
-# Checklist Audit Teaser
+# Teaser Audit Checklist
 
-- [ ] Klik semua aplikasi dock, tidak ada jendela ganda dan tidak menimpa kacau.
-- [ ] Draf selamat sesudah pindah aplikasi.
-- [ ] Lencana cocok hitungan nyata.
-- [ ] Pindah merek tidak membawa data merek asal.
-- [ ] Ikon dewasa premium, terbaca 24 piksel, tanpa kartun.
-- [ ] Fokus keyboard terlihat, Escape mundur satu lapis.
-- [ ] Lebar 320, 375, 414, 768, 1024, 1440 tanpa gulir menyamping.
-- [ ] Data belum live ditandai apa adanya.
+- [ ] Click every dock app: no duplicate windows and nothing covers the top bar or dock
+- [ ] Close, minimize, and restore work from both the window buttons and the dock
+- [ ] A draft asks before closing
+- [ ] No demo badge numbers and no mixed brand data
+- [ ] Desktop and phone widths tested with screenshots
+- [ ] No secret values in code, commits, or the public page
